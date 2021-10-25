@@ -16,4 +16,6 @@ List view access is based on a number of different Salesforce settings. They are
 
 See the below image which shows the fields which permissions get verified against on the list view. This data is pulled in from the core list view information.
 
+![Security Fields On List View Record](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/security-fields.png)
+
 NOTE - if security on the core list view is changed then Simpli List View data must be refreshed for that list view.
