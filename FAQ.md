@@ -4,7 +4,7 @@
 #### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
 #### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
-
+#### [Why is there not a lot of documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-there-not-a-lot-of-documentation-for-the-app)
 <br/>
 <br/>
 
