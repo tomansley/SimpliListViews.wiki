@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ### [List view should/shouldn't be showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up)
-### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up)
+### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
 ### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up)
 
 ## List view should/shouldn't be showing up
