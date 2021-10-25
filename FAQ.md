@@ -29,7 +29,10 @@ NOTE - if security on the core list view is changed then Simpli List View data m
 2. Does the object have core list views? If not then the object name will not be displayed.
 
 ## Where are all the videos showing the capabilities of Simpli List Views?
-They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1)
+They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
+
+## Why is there not a lot of documentation for the app?
+Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
 
 ## What should I do if I find an issue?
 Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
