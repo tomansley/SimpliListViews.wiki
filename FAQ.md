@@ -35,5 +35,10 @@ They can all be found on the appexchange page which is here - [Simpli List Views
 ## Why is there not a lot of documentation for the app?
 Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
 
+Note that there is a developer example tab which provides dev examples as well as descriptions of those examples and how to code for them.
+
+![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
+
+
 ## What should I do if I find an issue?
 Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
