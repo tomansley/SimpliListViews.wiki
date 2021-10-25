@@ -1,8 +1,8 @@
 # Frequently Asked Questions
 
 ## Object not showing up in object list
-1. fd
-2. fdfd
+1. Have the list views been refreshed?
+2. 
 
 ## List view should/shouldn't be showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
@@ -19,3 +19,6 @@ See the below image showing the fields which permissions get verified against on
 ![Security Fields On List View Record](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/security-fields.png)
 
 NOTE - if security on the core list view is changed then Simpli List View data must be refreshed for that list view.
+
+## Where are all the videos showing the capabilities of Simpli List Views?
+They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1)
