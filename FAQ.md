@@ -26,3 +26,6 @@ NOTE - if security on the core list view is changed then Simpli List View data m
 
 ## Where are all the videos showing the capabilities of Simpli List Views?
 They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1)
+
+## What should I do if I find an issue?
+Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
