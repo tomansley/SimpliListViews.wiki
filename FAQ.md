@@ -1,13 +1,16 @@
 # Frequently Asked Questions
 
+#### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
 #### [List view should/shouldn't be showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up)
 #### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
 #### [Why is there not a lot of documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-there-not-a-lot-of-documentation-for-the-app-1)
-#### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
 
 <br/>
 <br/>
+
+## What should I do if I find an issue?
+Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 
 ## List view should/shouldn't be showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
@@ -39,6 +42,15 @@ Note that there is a developer example tab which provides dev examples as well a
 
 ![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
 
+## Can I have list views auto refresh
+Yes. If the auto refresh button has been made available through admin config (defaulted to available) then users can auto refresh list views.
 
-## What should I do if I find an issue?
-Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
+## Can I add my own extra fields to a list view?
+Yes, you can for core list views. Once the list view is open add fields by going to the list view admin dialog (click on the far right button) and then add the API field names into the "Additional Fields" setting.
+
+![Additional Fields Example](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/additional-fields.png)
+
+## Whats the difference between core and custom list views?
+Core list views are always created through the standard Salesforce list view creation process. Simpli List Views then uses that data to display the list views again in the Simpli List View app. These list views are limited to what Salesforce allows the user to do.
+
+Custom list views are created through the Simpli List Views app by adding a record in the List View table.  From a data perspective these list views are only restricted by the SOQL query the user creates. Actions are not current available for custom list views. Inline editing is available although only for the header record fields. 
