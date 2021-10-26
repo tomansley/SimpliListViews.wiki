@@ -23,7 +23,7 @@ List view access is based on a number of different Salesforce settings. They are
 3. Is the current user in one of the GROUPS allowed by the list view?
 4. Is the current user in one of the ROLES allowed by the list view?
 5. Is the current user in one of the ROLES OR SUBORDINATES allowed by the list view?
-6. Is the current user in one of the TERRITORIES allowed by the list view? (to be implemented still)
+6. Is the current user in one of the TERRITORIES allowed by the list view? (still to be implemented)
 
 See the below image showing the fields which permissions get verified against on the list view. This data is pulled in from the core list view information.
 
