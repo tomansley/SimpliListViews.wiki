@@ -1,10 +1,10 @@
 # Frequently Asked Questions
 
 #### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
-#### [List view should/shouldn't be showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up-1)
-#### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
 #### [Why is there not a lot of documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-there-not-a-lot-of-documentation-for-the-app-1)
+#### [List view should/shouldn't be showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up-1)
+#### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
 #### [Can I have list views auto refresh?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-have-list-views-auto-refresh-1)
 #### [Can I add my own extra fields to a list view?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-add-my-own-extra-fields-to-a-list-view-1)
 #### [What's the difference between core and custom list views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#whats-the-difference-between-core-and-custom-list-views-1)
@@ -14,6 +14,16 @@
 
 ## What should I do if I find an issue?
 Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
+
+## Where are all the videos showing the capabilities of Simpli List Views?
+They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
+
+## Why is there not a lot of documentation for the app?
+Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
+
+Note that there is a developer example tab which provides dev examples as well as descriptions of those examples and how to code for them.
+
+![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
 
 ## List view should/shouldn't be showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
@@ -34,16 +44,6 @@ NOTE - if security on the core list view is changed then Simpli List View data m
 ## Object not showing up in object list
 1. Have the list views been refreshed? If any core setting changes, including security, the list view must be refreshed.
 2. Does the object have core list views? If not then the object name will not be displayed.
-
-## Where are all the videos showing the capabilities of Simpli List Views?
-They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
-
-## Why is there not a lot of documentation for the app?
-Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
-
-Note that there is a developer example tab which provides dev examples as well as descriptions of those examples and how to code for them.
-
-![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
 
 ## Can I have list views auto refresh
 Yes. If the auto refresh button has been made available through admin config (defaulted to available) then users can auto refresh list views.
