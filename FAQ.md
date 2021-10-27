@@ -16,8 +16,10 @@
 ## What should I do if I find an issue?
 Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 
+
 ## Where are all the videos showing the capabilities of Simpli List Views?
 They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
+
 
 ## Why is there not a lot of documentation for the app?
 Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
@@ -25,6 +27,7 @@ Since the app is built by one person the decision was made to create videos inst
 Note that there is a developer example tab which provides dev examples as well as descriptions of those examples and how to code for them.
 
 ![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
+
 
 ## What are the profile security settings I should use for my users?
 The following are profile settings which give access to all functionality for a profile.
@@ -35,6 +38,7 @@ Note that these settings will change depending on the functionality you allow fo
 
 1. To allow users to refresh/update the list view data they will need edit permission for the List Views custom object.
 2. To allow users to make changes to the page admin via the cog icon they will need modify all permission for the List View Config, List View Config Conditions and List View Config Parameters custom tables
+
 
 ## List view should/shouldn't be showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
