@@ -17,8 +17,6 @@
 ## What should I do if I find an issue?
 Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 
-<br/>
-
 ***
 
 <br/>
