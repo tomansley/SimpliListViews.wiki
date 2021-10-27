@@ -18,7 +18,9 @@
 Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 
 <br/>
+
 ***
+
 <br/>
 
 ## Where are all the videos showing the capabilities of Simpli List Views?
