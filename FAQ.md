@@ -25,6 +25,16 @@ Note that there is a developer example tab which provides dev examples as well a
 
 ![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
 
+## What are the profile security settings I should use for my users?
+The following are profile settings which give access to all functionality for a profile.
+
+![Profile Security Settings](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/standard-profile-security.png)
+
+Note that these settings will change slightly depending on the functionality you provide them - for instance -
+
+1. To allow users to refresh/update the list view data they will need edit permission for the List Views custom object.
+2. To allow users to make changes to the page admin via the cog icon they will need modify all permission for the List View Config, List View Config Conditions and List View Config Parameters custom tables
+
 ## List view should/shouldn't be showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
 
