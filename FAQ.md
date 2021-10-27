@@ -30,7 +30,7 @@ The following are profile settings which give access to all functionality for a 
 
 ![Profile Security Settings](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/standard-profile-security.png)
 
-Note that these settings will change slightly depending on the functionality you provide them - for instance -
+Note that these settings will change depending on the functionality you allow for the users -
 
 1. To allow users to refresh/update the list view data they will need edit permission for the List Views custom object.
 2. To allow users to make changes to the page admin via the cog icon they will need modify all permission for the List View Config, List View Config Conditions and List View Config Parameters custom tables
