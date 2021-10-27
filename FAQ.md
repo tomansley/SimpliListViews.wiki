@@ -20,14 +20,12 @@ Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 ***
 
 <br/>
-<br/>
 
 ## Where are all the videos showing the capabilities of Simpli List Views?
 They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
 
 ***
 
-<br/>
 <br/>
 
 ## Why is there not a lot of documentation for the app?
@@ -39,7 +37,6 @@ Note that there is a developer example tab which provides dev examples as well a
 
 ***
 
-<br/>
 <br/>
 
 ## What are the profile security settings I should use for my users?
@@ -54,7 +51,6 @@ Note that these settings will change depending on the functionality you allow fo
 
 ***
 
-<br/>
 <br/>
 
 ## List view should/shouldn't be showing up
@@ -76,7 +72,6 @@ NOTE - if security on the core list view is changed then Simpli List View data m
 ***
 
 <br/>
-<br/>
 
 ## Object not showing up in object list
 1. Have the list views been refreshed? If any core setting changes, including security, the list view must be refreshed.
@@ -85,14 +80,12 @@ NOTE - if security on the core list view is changed then Simpli List View data m
 ***
 
 <br/>
-<br/>
 
 ## Can I have list views auto refresh
 Yes. If the auto refresh button has been made available through admin config (defaulted to available) then users can auto refresh list views.
 
 ***
 
-<br/>
 <br/>
 
 ## Can I add my own extra fields to a list view?
@@ -103,7 +96,6 @@ Yes, you can for core list views. Once the list view is open add fields by going
 ***
 
 <br/>
-<br/>
 
 ## Whats the difference between core and custom list views?
 Core list views are always created through the standard Salesforce list view creation process. Simpli List Views then uses that data to display the list views again in the Simpli List View app. These list views are limited to what Salesforce allows the user to do.
@@ -113,12 +105,10 @@ Custom list views are created through the Simpli List Views app by adding a reco
 ***
 
 <br/>
-<br/>
 
 ## Can I create a list view with child records?
 Yes. A custom list view will need to be created for this.
 
 ***
 
-<br/>
 <br/>
