@@ -19,13 +19,10 @@ Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 
 ***
 
-<br/>
-
 ## Where are all the videos showing the capabilities of Simpli List Views?
 They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
 
-<br/>
-<br/>
+***
 
 ## Why is there not a lot of documentation for the app?
 Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
@@ -34,8 +31,7 @@ Note that there is a developer example tab which provides dev examples as well a
 
 ![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
 
-<br/>
-<br/>
+***
 
 ## What are the profile security settings I should use for my users?
 The following are profile settings which give access to all functionality for a profile.
@@ -47,8 +43,7 @@ Note that these settings will change depending on the functionality you allow fo
 1. To allow users to refresh/update the list view data they will need edit permission for the List Views custom object.
 2. To allow users to make changes to the page admin via the cog icon they will need modify all permission for the List View Config, List View Config Conditions and List View Config Parameters custom tables
 
-<br/>
-<br/>
+***
 
 ## List view should/shouldn't be showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
@@ -66,37 +61,34 @@ See the below image showing the fields which permissions get verified against on
 
 NOTE - if security on the core list view is changed then Simpli List View data must be refreshed for that list view.
 
-<br/>
-<br/>
+***
 
 ## Object not showing up in object list
 1. Have the list views been refreshed? If any core setting changes, including security, the list view must be refreshed.
 2. Does the object have core list views? If not then the object name will not be displayed.
 
-<br/>
-<br/>
+***
 
 ## Can I have list views auto refresh
 Yes. If the auto refresh button has been made available through admin config (defaulted to available) then users can auto refresh list views.
 
-<br/>
-<br/>
+***
 
 ## Can I add my own extra fields to a list view?
 Yes, you can for core list views. Once the list view is open add fields by going to the admin cog dialog (far right button) and then add the API field names into the "Additional Fields" setting.
 
 ![Additional Fields Example](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/additional-fields.png)
 
-<br/>
-<br/>
+***
 
 ## Whats the difference between core and custom list views?
 Core list views are always created through the standard Salesforce list view creation process. Simpli List Views then uses that data to display the list views again in the Simpli List View app. These list views are limited to what Salesforce allows the user to do.
 
 Custom list views are created through the Simpli List Views app by adding a record in the List View table.  From a data perspective these list views are only restricted by the SOQL query the user creates. Actions are not current available for custom list views. Inline editing is available although only for the header record fields. 
 
-<br/>
-<br/>
+***
 
 ## Can I create a list view with child records?
 Yes. A custom list view will need to be created for this.
+
+***
