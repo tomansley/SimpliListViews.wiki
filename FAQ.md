@@ -31,6 +31,7 @@ Note that there is a developer example tab which provides dev examples as well a
 
 <br/>
 <br/>
+
 ## What are the profile security settings I should use for my users?
 The following are profile settings which give access to all functionality for a profile.
 
