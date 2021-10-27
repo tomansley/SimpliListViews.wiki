@@ -49,7 +49,7 @@ Note that these settings will change depending on the functionality you allow fo
 1. To allow users to refresh/update the list view data they will need edit permission for the List Views custom object.
 2. To allow users to make changes to the page admin via the cog icon they will need modify all permission for the List View Config, List View Config Conditions and List View Config Parameters custom tables
 
-Also, the users should not be given access to the custom objects themselves. Any administrative work or data fixes that need to be made should be done by an administrator.
+Also, the users should not be given access to the custom object tabs themselves. Any administrative work or data fixes that need to be made should be done by an administrator.
 
 ***
 
