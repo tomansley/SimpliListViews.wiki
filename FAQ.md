@@ -29,6 +29,8 @@ Note that there is a developer example tab which provides dev examples as well a
 ![Developer Examples Tab](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/dev-examples.png)
 
 
+
+
 ## What are the profile security settings I should use for my users?
 The following are profile settings which give access to all functionality for a profile.
 
