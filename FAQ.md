@@ -56,7 +56,7 @@ Also, the users should not be given access to the custom object tabs themselves.
 
 <br/>
 
-## List view should/shouldn't be showing up
+## A list view is/isn't showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
 
 1. Does current user profile have "Modify All Data" permissions?
