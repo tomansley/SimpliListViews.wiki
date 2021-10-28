@@ -116,4 +116,4 @@ Yes. A custom list view will need to be created for this.
 <br/>
 
 ## List view sorting is not being saved for next time, Why?
-To ensure that sorting gets saved for a user so that they can return to the list view later and the sorting is defaulted your user must have create, edit and delete permissions for the List View User Config custom object.
+To ensure that sorting gets saved and defaulted your user must have create, edit and delete permissions for the List View User Config custom object.
