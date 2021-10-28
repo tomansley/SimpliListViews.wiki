@@ -117,3 +117,10 @@ Yes. A custom list view will need to be created for this.
 
 ## List view sorting is not being saved for next time, Why?
 To ensure that sorting gets saved and defaulted your user must have create, edit and delete permissions for the List View User Config custom object.
+
+![Sorting Security Settings](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/sorting-profile-security.png)
+
+***
+
+<br/>
+
