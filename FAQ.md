@@ -124,3 +124,12 @@ To ensure that sorting gets saved and defaulted your user must have create, edit
 
 <br/>
 
+## I created a custom list view but don't want it to be available to everybody!
+Standard list views are visible to all users except in cases where the sharing settings have been altered. This same approach is applied to custom list views. So, in order to add sharing settings to a custom list view the groups, roles and territories must be added to the list view config, similar to the example below.
+
+![Custom Visibility](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/custom-visibility.png)
+
+***
+
+<br/>
+
