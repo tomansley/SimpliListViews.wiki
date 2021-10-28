@@ -4,7 +4,7 @@
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
 #### [Why is there not a lot of documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-there-not-a-lot-of-documentation-for-the-app-1)
 #### [What are the profile security settings I should use for my users?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-are-the-profile-security-settings-i-should-use-for-my-users-1)
-#### [List view should/shouldn't be showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-shouldshouldnt-be-showing-up-1)
+#### [A list view is/isn't showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#a-list-view-isisnt-showing-up-1)
 #### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
 #### [Can I have list views auto refresh?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-have-list-views-auto-refresh-1)
 #### [Can I add my own extra fields to a list view?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-add-my-own-extra-fields-to-a-list-view-1)
