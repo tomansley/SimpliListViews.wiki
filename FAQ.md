@@ -130,6 +130,8 @@ Standard list views are visible to all users except in cases where the sharing s
 
 ![Custom Visibility](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/custom-visibility.png)
 
+Note that all group, role and territory names provided are the developer or API names.
+
 ***
 
 <br/>
