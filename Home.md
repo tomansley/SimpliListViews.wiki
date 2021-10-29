@@ -1,3 +1,3 @@
 # Welcome to the SimpliListViews wiki!
 
-## [FAQ](https://github.com/tomansley/SimpliListViews/wiki/FAQ)
+## [Frequently Asked Questions](https://github.com/tomansley/SimpliListViews/wiki/FAQ)
