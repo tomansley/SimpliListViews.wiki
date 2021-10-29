@@ -1,6 +1,6 @@
 # SimpliListViews
 
-Trying to figure out a problem? Try this FAQ page - https://github.com/tomansley/SimpliListViews/wiki/FAQ
+Trying to figure out a problem? [Try the FAQ Page](https://github.com/tomansley/SimpliListViews/wiki/FAQ)
 
 ## Feature Overview
 * List views for all objects on one page
