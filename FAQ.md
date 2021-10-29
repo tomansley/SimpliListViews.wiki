@@ -136,3 +136,12 @@ Note that all group, role and territory names provided are the developer or API 
 
 <br/>
 
+## I want to be able to edit records on a Simpli List View. What are my options?
+1. **Edit Action** – this is only for a single record. It allows you to edit a single record and shows the existing data.
+2. **Update Action** – this is for one or multiple records. It is used to update a configured number of fields. It is for mass update of records with specific values.
+3. **Edit All Action** – this action uses the inline editing feature for each record. It sets all records inline editing on and allows the user to update those fields and records that they want that are allowed to be updated. Although all records are set to inline editing single or all records can be saved at a time.
+4. **Single Record Inline Edit** – this is not an action. If inline editing is enabled and you double click on a record it will become available to be edited and saved.
+
+Note the following - 
+* at with inline editing if the fields are not editable by the user they do not become editable.
+
