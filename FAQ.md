@@ -143,5 +143,6 @@ Note that all group, role and territory names provided are the developer or API 
 4. **Single Record Inline Edit** – this is not an action. If inline editing is enabled and you double click on a record it will become available to be edited and saved.
 
 Note the following - 
-* at with inline editing if the fields are not editable by the user they do not become editable.
+* for inline editing only fields that are editable by the user based on permissions are available to be edited.
+* when using the Edit All Action individual records can be saved. It is not necessary that all records be saved at the same time. 
 
