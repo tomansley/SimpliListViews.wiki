@@ -12,6 +12,7 @@
 #### [Can I create a list view with child records?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-list-view-with-child-records-1)
 #### [List view sorting is not being saved for next time. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-sorting-is-not-being-saved-for-next-time-why-1)
 #### [I created a custom list view but don't want it to be available to every user](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-created-a-custom-list-view-but-dont-want-it-to-be-available-to-every-user-1)
+#### [I want to be able to edit records on a Simpli List View. What are my options?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-want-to-be-able-to-edit-records-on-a-simpli-list-view-what-are-my-options-1)
 <br/>
 <br/>
 
