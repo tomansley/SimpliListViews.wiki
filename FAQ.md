@@ -152,7 +152,7 @@ Note the following -
 
 <br/>
 
-## I have two list views on the page but when I select records from one the other does not filter based on the selection!
+## I have two list views on the page to allow for filtering. But when I select records from one the other does not filter based on the selection!
 Check the following - 
 1. For the SLV component that will be filtering its records make sure the "Use Message Channel" checkbox is checked.
 2. Make sure the "Joined Field Name" is set on the SLV component that will be filtering its records and is correct. This value must be the API field name for the records in the SLV component that hold the Id values of the records being checked from the first SLV component. 
