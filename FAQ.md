@@ -147,3 +147,13 @@ Note the following -
 * for inline editing only fields that are editable by the user based on permissions are available to be edited.
 * when using the Edit All Action individual records can be saved. It is not necessary that all records be saved at the same time. 
 
+***
+
+<br/>
+
+## I have two list views on the page but when I select records from one the other does not filter based on the selection!
+Check the following - 
+1. For the SLV component that will be filtering its records make sure the "Use Message Channel" checkbox is checked.
+2. Make sure the "Joined Field Name" is set on the SLV component that will be filtering its records and is correct. This value must be the API field name for the records in the SLV component that hold the Id values of the records being checked from the first SLV component. 
+
+For example - if the first SLV component holds Accounts and the second SLV component holds Contacts the "Joined Field Name would be "AccountId" since that is the API field name on the Contact that would be used to filter on the selected Accounts.
