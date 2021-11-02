@@ -2,7 +2,7 @@
 
 #### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
-#### [Why is there not a lot of documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-there-not-a-lot-of-documentation-for-the-app-1)
+#### [Where is the documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-is-the-documentation-for-the-app-1)
 #### [What are the profile security settings I should use for my users?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-are-the-profile-security-settings-i-should-use-for-my-users-1)
 #### [A list view is/isn't showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#a-list-view-isisnt-showing-up-1)
 #### [Object not showing up in object list](https://github.com/tomansley/SimpliListViews/wiki/FAQ#object-not-showing-up-in-object-list-1)
@@ -32,8 +32,8 @@ They can all be found on the appexchange page which is here - [Simpli List Views
 
 <br/>
 
-## Why is there not a lot of documentation for the app?
-Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The only documentation currently created for the project is this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
+## Where is the documentation for the app?
+Since the app is built by one person the decision was made to create videos instead of documentation. Documentation takes a lot of time to create and once created needs to be constantly revised. This would take away from adding new features! The documentation that has been created includes this FAQ page and the start page on the app which contains valuable information regarding configuration options and actions and adding extension actions.
 
 Note that there is a developer example tab which provides dev examples as well as descriptions of those examples and how to code for them.
 
