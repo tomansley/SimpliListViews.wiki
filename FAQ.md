@@ -183,3 +183,5 @@ With that said, here are some general guidelines to try and resolve these issues
 ![User Record Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/list-view-record-size.png)
 
          **Admin Page** - sys admins can set the org wide max return size of the records in the admin page.
+
+![Sys Admin Page Record Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/admin-page-record-size.png)
