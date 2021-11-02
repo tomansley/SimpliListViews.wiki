@@ -185,3 +185,6 @@ With that said, here are some general guidelines to try and resolve these issues
 
 **Admin Page** - sys admins can set the org wide max return size of the records in the admin page.
 ![Sys Admin Page Record Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/admin-page-record-size.png)
+
+3. Another option is to utilize the paging mechanism that is built into SLV. This allows a larger number of records to be displayed in the list views by handling the records in batches. To use this method a sys admin must appropriately set the Query Paging Size in the admin page. For example, if the Max Rows Displayed is set to 800 and the Query Paging Size is set to 50 then a list view would be able to display a maximum of 800 rows in the list view but the data would be returned in batches of 50, thus taking 16 round trips to return all data.
+
