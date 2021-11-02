@@ -14,7 +14,7 @@
 #### [I created a custom list view but don't want it to be available to every user](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-created-a-custom-list-view-but-dont-want-it-to-be-available-to-every-user-1)
 #### [I want to be able to edit records on a Simpli List View. What are my options?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-want-to-be-able-to-edit-records-on-a-simpli-list-view-what-are-my-options-1)
 #### [I have two list views on the page to allow for filtering. But when I select records from one the other does not filter based on the selection!](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-have-two-list-views-on-the-page-to-allow-for-filtering-but-when-i-select-records-from-one-the-other-does-not-filter-based-on-the-selection-1)
-#### [I am getting Apex CPU timeout errors. How can I stop these?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-am-getting-apex-cpu-timeout-errors-how-can-i-stop-these-1)
+#### [I keep getting Apex CPU timeout errors. How can I stop these?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-apex-cpu-timeout-errors-how-can-i-stop-these-1)
 <br/>
 <br/>
 
@@ -164,7 +164,7 @@ For example - if the first SLV component holds Accounts and the second SLV compo
 
 <br/>
 
-## I am getting Apex CPU timeout errors. How can I stop these?
+## I keep getting Apex CPU timeout errors. How can I stop these?
 Salesforce only returns a maximum of 200 records in a list view and after that the user must page through the data. Also, there are only a set number of columns that Salesforce allows to be displayed in a list view. These limits are there for good reason. We work in a multi-tenant environment! But, depending on business process these limits can be frustrating. SLV was partly created to resolve these limits.
 
 Timeouts typically happen for a couple of reasons -
