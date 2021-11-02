@@ -178,4 +178,8 @@ With that said, here are some general guidelines to try and resolve these issues
 1. Reduce the columns being displayed if possible. Column reduction will greatly improve performance.
 2. Reduce the number of records that are returned for the list view. There are a few ways that this can be set.
 
-     **List View Config** - users are able to set the return size of the records in the list view config
+         **List View Config** - users are able to set the return size of the records in the list view config
+
+![User Record Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/list-view-record-size.png)
+
+         **Admin Page** - sys admins can set the org wide max return size of the records in the admin page.
