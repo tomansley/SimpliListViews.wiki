@@ -158,3 +158,18 @@ Check the following -
 2. Make sure the "Joined Field Name" is set on the SLV component that will be filtering its records and is correct. This value must be the API field name for the records in the SLV component that hold the Id values of the records being checked from the first SLV component. 
 
 For example - if the first SLV component holds Accounts and the second SLV component holds Contacts the "Joined Field Name would be "AccountId" since that is the API field name on the Contact that would be used to filter on the selected Accounts.
+
+***
+
+<br/>
+
+## I am getting Apex CPU timeout errors for some list views. How can I stop these?
+Salesforce only returns a maximum of 200 records in a list view and after that the user must page through the data. Also, there are only a set number of columns that Salesforce allows to be displayed in a list view. These limits are there for good reason. We work in a multi-tenant environment! But, depending on business process these limits can be frustrating. SLV was partly created to resolve these limits.
+
+Timeouts typically happen for a couple of reasons -
+
+* The number of columns in the list view plays a big part in how long the data takes to load. Try to ensure that only those columns that are necessary for the user to make decisions are displayed. Typically no more than 10 or 12 should be displayed.
+* The number of records returned at one time also has a big influence on how long the data takes to load. The number of rows returned at one time should preferably not be more than a few hundred.
+
+
+With that said, there is no right answer for this issue as it can stem from a number of reasons. But what follows are some general guidelines.
