@@ -173,4 +173,8 @@ Timeouts typically happen for a couple of reasons -
 * The number of records returned at one time also has a big influence on how long the data takes to load. The number of rows returned at one time should preferably not be more than a few hundred.
 
 
-With that said, there is no right answer for this issue as it can stem from a number of reasons. But what follows are some general guidelines.
+With that said, here are some general guidelines to try and resolve these issues - 
+
+1. Reduce the columns being displayed if possible. Column reduction will greatly improve performance.
+2. Reduce the number of records that are returned for the list view. There are a few ways that this can be set.
+* List View Config - users are able to set the return size of the records in the list view config
