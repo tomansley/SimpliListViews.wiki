@@ -197,7 +197,7 @@ With that said, here are some general guidelines to try and resolve these issues
 
 ## List view actions are not showing up for a list view. Why?
 Actions are displayed for a list view based on a number of criteria. The criteria include - 
-* Actions are paired with the kind of list view. Actions with record type Core are only available for core list views. Actions with record type Custom are only available for custom list views.
+* Actions are paired with the kind of list view. Actions with record type **Core** are only available for core list views. Actions with record type **Custom** are only available for custom list views.
 * If an object type is set on the action the action will only be available for list views that have that same object type.
 * If the action is of record type Custom then the subtype of the action must be set. This subtype must match the subtype of the list view being displayed.
 * If the action has Permissions set on it then the user must have those permissions for the object type in order to see the action.
