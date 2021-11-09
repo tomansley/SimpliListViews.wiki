@@ -15,7 +15,7 @@
 #### [I want to be able to edit records on a Simpli List View. What are my options?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-want-to-be-able-to-edit-records-on-a-simpli-list-view-what-are-my-options-1)
 #### [I have two list views on the page to allow for filtering. But when I select records from one the other does not filter based on the selection!](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-have-two-list-views-on-the-page-to-allow-for-filtering-but-when-i-select-records-from-one-the-other-does-not-filter-based-on-the-selection-1)
 #### [I keep getting Apex CPU timeout errors. How can I stop these?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-apex-cpu-timeout-errors-how-can-i-stop-these-1)
-#### [List view actions are not showing up for a list view. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-apex-cpu-timeout-errors-how-can-i-stop-these-1)
+#### [List view actions are not showing up for a list view. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-actions-are-not-showing-up-for-a-list-view-why-1)
 <br/>
 <br/>
 
@@ -204,4 +204,5 @@ Actions are displayed for a list view based on a number of criteria. The criteri
 * The action must be active for it to be displayed.
 
 The following image shows the fields which are critical to identifying whether the action will be available for a list view -
+
 ![Batch Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/action-fields.png)
