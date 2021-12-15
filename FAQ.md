@@ -16,6 +16,7 @@
 #### [I have two list views on the page to allow for filtering. But when I select records from one the other does not filter based on the selection!](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-have-two-list-views-on-the-page-to-allow-for-filtering-but-when-i-select-records-from-one-the-other-does-not-filter-based-on-the-selection-1)
 #### [I keep getting Apex CPU timeout errors. How can I stop these?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-apex-cpu-timeout-errors-how-can-i-stop-these-1)
 #### [List view actions are not showing up for a list view. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-actions-are-not-showing-up-for-a-list-view-why-1)
+#### [I keep getting governor limit alert emails. What's happening?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-governor-limit-alert-emails-whats-happening-1)
 <br/>
 <br/>
 
