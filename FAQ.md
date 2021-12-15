@@ -206,3 +206,14 @@ Actions are displayed for a list view based on a number of criteria. The criteri
 The following image shows the fields which are critical to identifying whether the action will be available for a list view -
 
 ![Batch Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/action-fields.png)
+
+***
+
+<br/>
+
+## I keep getting governor limit alert emails. What's happening?
+There could be any number of reasons why SLV hits governor limits. The following are things to check before submitting an issue - 
+* Too much list view data - this sometimes happens when the list view is too wide (too many columns) with too many rows being returned. The only option here is to reduce the amount of data being returned by either returning fewer rows or reducing the number of columns.
+* Org usage already high - this sometimes happens if the org is already being used extensively and then SLV is installed and initialized. When SLV first initializes it uses 2 x list view count of API requests. So for example if the org has 800 core list views at initialization it will perform 1600 API requests. To check the current system API usage go to Setup -> System Overview. See screenshot below
+
+![System Overview API Requests](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/api-requests-sys-overview.png)
