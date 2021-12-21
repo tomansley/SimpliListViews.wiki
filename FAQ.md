@@ -202,6 +202,7 @@ Actions are displayed for a list view based on a number of criteria. The criteri
 * If an object type is set on the action the action will only be available for list views that have that same object type.
 * If the action is of record type Custom then the subtype of the action must be set. This subtype must match the subtype of the list view being displayed.
 * If the action has Permissions set on it then the user must have those permissions for the object type in order to see the action.
+* If the action has a component name set on it then the action will only be displayed on that LWC component.
 * The action must be active for it to be displayed.
 
 The following image shows the fields which are critical to identifying whether the action will be available for a list view -
