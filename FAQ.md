@@ -207,7 +207,7 @@ Actions are displayed for a list view based on a number of criteria. The criteri
 
 The following image shows the fields which are critical to identifying whether the action will be available for a list view -
 
-![Batch Size Config](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/action-fields.png)
+![Action Visibility Fields](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/action-fields.png)
 
 ***
 
