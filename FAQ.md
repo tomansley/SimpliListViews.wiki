@@ -2,6 +2,7 @@
 
 #### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
+#### [How do I turn debugging on and off?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-is-the-documentation-for-the-app-1)
 #### [Where is the documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-is-the-documentation-for-the-app-1)
 #### [What are the profile security settings I should use for my users?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-are-the-profile-security-settings-i-should-use-for-my-users-1)
 #### [A list view is/isn't showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#a-list-view-isisnt-showing-up-1)
@@ -29,6 +30,21 @@ Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 
 ## Where are all the videos showing the capabilities of Simpli List Views?
 They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
+
+***
+
+<br/>
+
+## How do I turn debugging on and off?
+Simpli List Views has enhanced debugging capabilities to allow for quicker help and resolution if there are persistent problems found with SLV. Many of the debugging logs are technically detailed and will only make sense to the developer of SLV. To turn on debugging go to the admin page and set the "Debug" parameter value to true.
+
+![Admin Debugging Parameter](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/debugging.png)
+
+Note - when debugging is turned on large amounts of data will be saved. This may reduce performance as well as use up a lot of data space. It is advised to turn debugging on for short periods of time just to capture the data that is needed.
+
+Once debugging has been turned on the action can be performed which is causing problems. The debugging logs can then be viewed by going to the "List View Logs" tab in the SLV Admin app.
+
+![Debugging Logs](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/debugging-logs.png)
 
 ***
 
@@ -229,21 +245,33 @@ The admin export function allows admins to move config from one org to another. 
 
 * Custom List Views - all custom list views. This includes custom list views of subtype Manual as well as Tooling. Core list views do not get copied over as a refresh will accomplish the same thing.
 * Custom List View Configs - all configuration for the custom list views added above are also added. This includes all config parameters and highlighting conditions.
-* All Actions - all actions are added. This includes all core actions as these may have been customized.
+* All Actions - all actions are added. This includes all core actions as these may have been customized. All action parameters are also included.
 
 ***
 
 <br/>
 
-## When importing from file not all data is added. Why?
-Text goes here.
+## When importing from file not all data is successfully processed. Why?
+When importing data, once the import is complete some basic results are displayed to the user to give them an indication as to what processing took place. The results are displayed as follows - 
+
+![Import Results](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/import-results.png)
+
+The above results shows the following occurred - 
+
+* List Views - 11 upserted and 0 errors
+* List View Configs - 12 upsrted and 0 errors
+* Actions - 2 upserted and 17 errors
+
+Note that importing will update a record if its detected that it already exists in the org. If the record cannot be found an insertion will occur.
+
+For those records that errored there could be a number of reasons. The best way to start identifying what the issue is would be to ensure debugging is turned on 
 
 ***
 
 <br/>
 
 ## Can I create a custom export file for importing into Simpli List Views using the import function?
-Yes, a custom export file can be created although it is not recommended as the customization of the file is not supported. If customizing, the file must follow the exact JSON format of the export file. What is suggested is to create an export file and then use that as a template for any changes. The following customizations can be performed on the export file - 
-* New list views, configs and actions can be created. The exact fields must be filled in as what is provided in the export file. Also, for all entities the simpli_lv__Primary_Key__c field must be unique.
+Yes, a custom export file can be created although customization of the file is not supported. If customizing, the file must follow the exact JSON format of the export file. What is suggested is to create an export file and then use that as a template for any changes. The following customizations can be performed on the export file - 
+* New list views, configs and actions can be created. The exact fields must be filled in as what is provided in the export file. Also, for all entities the simpli_lv__Primary_Key__c field must be unique. This will ensure the entity is created and not updated.
 * List views, configs and actions can be cloned. This can be done by copying the entity to be cloned and then updating those fields to be changed. Be sure to update the simpli_lv__Primary_Key__c field on the entity to make sure its unique.
 
