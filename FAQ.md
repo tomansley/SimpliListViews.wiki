@@ -36,7 +36,7 @@ They can all be found on the appexchange page which is here - [Simpli List Views
 <br/>
 
 ## How do I turn debugging on and off?
-Simpli List Views has enhanced debugging capabilities to allow for quicker help and resolution if there are persistent problems found with SLV. Many of the debugging logs are technically detailed and will only make sense to the developer of SLV. To turn on debugging go to the admin page and set the "Debug" parameter value to true.
+Simpli List Views has enhanced debugging capabilities to allow for quicker help and resolution if persistent problems are found. Many of the debugging logs are technically detailed and will only make sense to the developer of SLV. To turn on debugging go to the admin page and set the "Debug" parameter value to true.
 
 ![Admin Debugging Parameter](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/debugging.png)
 
