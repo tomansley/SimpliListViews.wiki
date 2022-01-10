@@ -2,7 +2,7 @@
 
 #### [What should I do if I find an issue?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-should-i-do-if-i-find-an-issue-1)
 #### [Where are all the videos showing the capabilities of Simpli List Views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-are-all-the-videos-showing-the-capabilities-of-simpli-list-views-1)
-#### [How do I turn debugging on and off?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-is-the-documentation-for-the-app-1)
+#### [How do I turn debugging on and off?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#how-do-i-turn-debugging-on-and-off-1)
 #### [Where is the documentation for the app?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#where-is-the-documentation-for-the-app-1)
 #### [What are the profile security settings I should use for my users?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-are-the-profile-security-settings-i-should-use-for-my-users-1)
 #### [A list view is/isn't showing up](https://github.com/tomansley/SimpliListViews/wiki/FAQ#a-list-view-isisnt-showing-up-1)
