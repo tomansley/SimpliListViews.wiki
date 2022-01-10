@@ -219,3 +219,31 @@ There could be any number of reasons why SLV hits governor limits. The following
 * **Org usage already high** - this sometimes happens if the org is already being used extensively and then SLV is installed and initialized. When SLV first initializes it uses 2 x list view count of API requests. So for example if the org has 800 core list views at initialization it will perform 1600 API requests. To check the current system API usage go to Setup -> System Overview. See screenshot below
 
 ![System Overview API Requests](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/api-requests-sys-overview.png)
+
+***
+
+<br/>
+
+## What data gets exported to file when using the admin export function?
+The admin export function allows admins to move config from one org to another. This is especially useful when a developer sandbox is created which has no data. The following data gets added to the export file - 
+
+* Custom List Views - all custom list views. This includes custom list views of subtype Manual as well as Tooling. Core list views do not get copied over as a refresh will accomplish the same thing.
+* Custom List View Configs - all configuration for the custom list views added above are also added. This includes all config parameters and highlighting conditions.
+* All Actions - all actions are added. This includes all core actions as these may have been customized.
+
+***
+
+<br/>
+
+## When importing from file not all data is added. Why?
+Text goes here.
+
+***
+
+<br/>
+
+## Can I create a custom export file for importing into Simpli List Views using the import function?
+Yes, a custom export file can be created although it is not recommended as the customization of the file is not supported. If customizing, the file must follow the exact JSON format of the export file. What is suggested is to create an export file and then use that as a template for any changes. The following customizations can be performed on the export file - 
+* New list views, configs and actions can be created. The exact fields must be filled in as what is provided in the export file. Also, for all entities the simpli_lv__Primary_Key__c field must be unique.
+* List views, configs and actions can be cloned. This can be done by copying the entity to be cloned and then updating those fields to be changed. Be sure to update the simpli_lv__Primary_Key__c field on the entity to make sure its unique.
+
