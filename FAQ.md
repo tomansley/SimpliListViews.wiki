@@ -18,6 +18,7 @@
 #### [I keep getting Apex CPU timeout errors. How can I stop these?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-apex-cpu-timeout-errors-how-can-i-stop-these-1)
 #### [List view actions are not showing up for a list view. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-actions-are-not-showing-up-for-a-list-view-why-1)
 #### [I keep getting governor limit alert emails. What's happening?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-governor-limit-alert-emails-whats-happening-1)
+#### [What data gets exported to file when using the admin export function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-data-gets-exported-to-file-when-using-the-admin-export-function-1)
 <br/>
 <br/>
 
