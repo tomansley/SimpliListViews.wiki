@@ -20,7 +20,7 @@
 #### [I keep getting governor limit alert emails. What's happening?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-keep-getting-governor-limit-alert-emails-whats-happening-1)
 #### [What data gets exported to file when using the admin export function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-data-gets-exported-to-file-when-using-the-admin-export-function-1)
 #### [When importing from file not all data is successfully processed. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#when-importing-from-file-not-all-data-is-successfully-processed-why-1)
-#### [Can I create a custom export file for importing into Simpli List Views using the import function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-custom-export-file-for-importing-into-simpli-list-views-using-the-import-function)
+#### [Can I create a custom export file for importing into Simpli List Views using the import function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-custom-export-file-for-importing-into-simpli-list-views-using-the-import-function-1)
 <br/>
 <br/>
 
