@@ -234,6 +234,7 @@ The following image shows the fields which are critical to identifying whether t
 
 ## I keep getting governor limit alert emails. What's happening?
 There could be any number of reasons why SLV hits governor limits. The following are things to check before submitting an issue - 
+* **Email threshold reached** - sometimes the thresholds set by Salesforce to send an email are breached by SLV. This does not mean anything is wrong. An example of this is when initializing or refreshing the list views. These emails should not occur much other than during initialization of the list views.
 * **Too much list view data** - this sometimes happens when the list view is too wide (too many columns) with too many rows being returned. The only option here is to reduce the amount of data being returned by either returning fewer rows or reducing the number of columns.
 * **Org usage already high** - this sometimes happens if the org is already being used extensively and then SLV is installed and initialized. When SLV first initializes it uses 2 x list view count of API requests. So for example if the org has 800 core list views at initialization it will perform 1600 API requests. To check the current system API usage go to Setup -> System Overview. See screenshot below
 
