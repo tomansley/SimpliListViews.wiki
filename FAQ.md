@@ -83,12 +83,13 @@ Also, the users should not be given access to the custom object tabs themselves.
 ## A list view is/isn't showing up
 List view access is based on a number of different Salesforce settings. They are checked in the following precedence and if any one of them is TRUE the list view is displayed -
 
-1. Does current user profile have "Modify All Data" permissions?
-2. Does the current user OWN the list view?
-3. Is the current user in one of the GROUPS allowed by the list view?
-4. Is the current user in one of the ROLES allowed by the list view?
-5. Is the current user in one of the ROLES OR SUBORDINATES allowed by the list view?
-6. Is the current user in one of the TERRITORIES allowed by the list view? (still to be implemented)
+1. Can the user see the list view? (This can be determined by opening the dev console as the user and running the following query - SELECT Id FROM ListView WHERE Name = 'LIST_VIEW_NAME'. The Id of the list view should be returned)
+2. Does current user profile have "Modify All Data" permissions?
+3. Does the current user OWN the list view?
+4. Is the current user in one of the GROUPS allowed by the list view?
+5. Is the current user in one of the ROLES allowed by the list view?
+6. Is the current user in one of the ROLES OR SUBORDINATES allowed by the list view?
+7. Is the current user in one of the TERRITORIES allowed by the list view? (still to be implemented)
 
 See the below image showing the fields which permissions get verified against on the list view. This data is pulled in from the core list view information.
 
