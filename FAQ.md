@@ -85,7 +85,7 @@ List view access is based on a number of different Salesforce settings. They are
 
 1. Can the user see the list view? (This can be determined by opening the dev console as the user, running the following query and seeing results) - 
 
-`SELECT Id FROM ListView WHERE Name = 'LIST VIEW NAME GOES HERE'`
+    `SELECT Id FROM ListView WHERE Name = 'LIST VIEW NAME GOES HERE'`
 
 2. Does current user profile have "Modify All Data" permissions?
 3. Does the current user OWN the list view?
