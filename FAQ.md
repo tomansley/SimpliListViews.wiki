@@ -34,6 +34,8 @@ Report it [here](https://github.com/tomansley/SimpliListViews/issues) on github.
 ## Where are all the videos showing the capabilities of Simpli List Views?
 They can all be found on the appexchange page which is here - [Simpli List Views AppExchange Page](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FZ7BDUA1). Scroll to the bottom section called "Customization Guides".
 
+They can also be found on the Start page once the app has been installed - https://<ORG_URL>/lightning/n/simpli_lv__List_Views_Start
+
 ***
 
 <br/>
