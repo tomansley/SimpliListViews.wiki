@@ -21,6 +21,7 @@
 #### [What data gets exported to file when using the admin export function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#what-data-gets-exported-to-file-when-using-the-admin-export-function-1)
 #### [When importing from file not all data is successfully processed. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#when-importing-from-file-not-all-data-is-successfully-processed-why-1)
 #### [Can I create a custom export file for importing into Simpli List Views using the import function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-custom-export-file-for-importing-into-simpli-list-views-using-the-import-function-1)
+#### [One of my fields will not allow for inline editing. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#one-of-my-fields-will-not-allow-for-inline-editing-why-1)
 <br/>
 <br/>
 
@@ -298,7 +299,7 @@ There are a few cases where inline editing is not possible. These include -
 3. Rich text fields.
 4. Fields not associated directly with the object. Most of these cases involve fields on a child or lookup object. The rule of thumb is that only fields directly on the object that the list view is associated with will be available for inline editing.
 
-Here are examples that are and are not allowed - 
+Here are field examples that are and are not allowed - 
 
 * For a list view based off an account - Name - allowed
 * For a list view based off an account - Contact.Name - not allowed
