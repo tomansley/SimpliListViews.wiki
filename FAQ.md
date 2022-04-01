@@ -285,3 +285,26 @@ Yes, a custom export file can be created although customization of the file is n
 * New list views, configs and actions can be created. The exact fields must be filled in as what is provided in the export file. Also, for all entities the simpli_lv__Primary_Key__c field must be unique. This will ensure the entity is created and not updated.
 * List views, configs and actions can be cloned. This can be done by copying the entity to be cloned and then updating those fields to be changed. Be sure to update the simpli_lv__Primary_Key__c field on the entity to make sure its unique.
 
+
+***
+
+<br/>
+
+## One of my fields will not allow for inline editing. Why?
+There are a few cases where inline editing is not possible. These include - 
+
+1. Formula fields.
+2. Geolocation fields.
+3. Rich text fields.
+4. Fields not associated directly with the object. Most of these cases involve fields on a child or lookup object. The rule of thumb is that only fields directly on the object that the list view is associated with will be available for inline editing.
+
+Here are examples that are and are not allowed - 
+
+* For a list view based off an account - Name - allowed
+* For a list view based off an account - Contact.Name - not allowed
+* For a custom list view based off an opportunity - CloseDate - allowed
+* For a custom list view based off an opportunity with line item children - Opportunity.OpportunityLineItem.Quantity - not allowed
+
+Note that this also applies to any field that is added as an additional field to the list view via its admin settings.
+
+Other cases where inline editing is not available include fields that are of type formula, geolocation and rich text fields.
