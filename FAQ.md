@@ -22,6 +22,7 @@
 #### [When importing from file not all data is successfully processed. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#when-importing-from-file-not-all-data-is-successfully-processed-why-1)
 #### [Can I create a custom export file for importing into Simpli List Views using the import function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-custom-export-file-for-importing-into-simpli-list-views-using-the-import-function-1)
 #### [One of my fields will not allow for inline editing. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#one-of-my-fields-will-not-allow-for-inline-editing-why-1)
+#### [Why is the text filtering not available for some of my custom list views](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-does-the-text-filtering-not-show-up-for-some-of-my-custom-list-views-1)
 <br/>
 <br/>
 
@@ -314,7 +315,7 @@ Other cases where inline editing is not available include fields that are of typ
 
 <br/>
 
-## Why does the text filtering not show up for some of my custom list views?
+## Why is the text filtering not available for some of my custom list views?
 Custom list views can use the filtering capability except those custom list views that have related children returned.
 
 So for example – 
