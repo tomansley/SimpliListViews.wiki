@@ -309,3 +309,23 @@ Here are field examples that are and are not allowed -
 Note that this also applies to any field that is added as an additional field to the list view via its admin settings.
 
 Other cases where inline editing is not available include fields that are of type formula, geolocation and rich text fields.
+
+***
+
+<br/>
+
+## Why does the text filtering not show up for some of my custom list views?
+Custom list views can use the filtering capability except those custom list views that have related children returned.
+
+So for example – 
+
+* This will allow text filtering – 
+
+`SELECT Name, Status, Type, Phone FROM CampaignMember`
+
+* This will NOT – 
+
+`SELECT Name, StageName, CloseDate, ExpectedRevenue, simpli_lv__TrackingNumber__c, Account.Type, Account.Industry, Pricebook2.Name, PriceBook2.IsActive, (SELECT Name, ListPrice, Product2.Name, Product2.ProductCode, Product2.LastModifiedBy.Name, Quantity, TotalPrice FROM OpportunityLineItems) FROM Opportunity WHERE HasOpportunityLineItem = true AND IsWon = false`
+
+The reason is that text filtering uses SOSL and SOSL does not support related children in the query.
+
