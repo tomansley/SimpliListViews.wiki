@@ -339,6 +339,6 @@ To resolve this issue either go to the admin page and click the Create button in
 
 ![image](https://user-images.githubusercontent.com/375321/214380637-0c0ded93-6b31-48ac-9afe-3d0a6d857b69.png)
 
-or export the configuration from another org that holds the config and then import the configuration into this org -
+or go to another org that holds the configuration and click the export button then go back to the broken org and import the configuration -
 
 ![image](https://user-images.githubusercontent.com/375321/214380828-8ef6ae22-63e8-4c9e-89e2-606af9eac414.png)
