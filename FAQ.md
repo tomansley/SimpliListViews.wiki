@@ -330,3 +330,6 @@ So for example –
 
 The reason is that text filtering uses SOSL and SOSL does not support related children in the query.
 
+## I refreshed my sandbox and now get the following error - Global config not found. Go to the admin page and either import a config file or create a new config.
+If you are getting an error similar to this screenshot then chances are you have refreshed a sandbox and SLV can no longer find the config it needs to operate.
+![image](https://user-images.githubusercontent.com/375321/214379353-af402526-5171-4cee-9485-75a75c2729a0.png)
