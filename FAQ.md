@@ -342,3 +342,17 @@ To resolve this issue either go to the admin page and click the Create button in
 or go to another org that holds the configuration and click the export button then go back to the broken org and import the configuration -
 
 ![image](https://user-images.githubusercontent.com/375321/214380828-8ef6ae22-63e8-4c9e-89e2-606af9eac414.png)
+
+If for some reason the admin page is not accessible then do the following - 
+
+1. As a sys admin go into settings and clear the cache. Settings -> Platform Cache -> SimpliListViewsCache -> Clear Cache.
+2. Look at the records you have in Simpli List Views Admin (app) -> List View Config Parameters (tab) -> All:All List View 
+
+You should be seeing the following config parameters with values approximating the below – 
+![image](https://user-images.githubusercontent.com/375321/214397556-139e51be-9147-483d-9906-f89748328c09.png)
+
+If you are missing any then add a new one manually. You should be able to look at your PROD org and copy them over. Make sure the List View Config parent each new parameter is associated with is the correct one. Should be one that looks like this - 
+
+![image](https://user-images.githubusercontent.com/375321/214397797-c6ea6f04-8b29-4bef-a5dc-8136fb57b266.png)
+
+Once the config parameters have been created see if you can access the admin page and refresh the list views.
