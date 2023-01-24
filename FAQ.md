@@ -334,3 +334,11 @@ The reason is that text filtering uses SOSL and SOSL does not support related ch
 ## I refreshed my sandbox and now get the following error - Global config not found. Go to the admin page and either import a config file or create a new config.
 If you are getting an error similar to this screenshot then chances are you have refreshed a sandbox and SLV can no longer find the config it needs to operate.
 ![image](https://user-images.githubusercontent.com/375321/214379353-af402526-5171-4cee-9485-75a75c2729a0.png)
+
+To resolve this issue either go to the admin page and click the Create button in the Import/Export section - 
+
+![image](https://user-images.githubusercontent.com/375321/214380637-0c0ded93-6b31-48ac-9afe-3d0a6d857b69.png)
+
+or export the configuration from another org that holds the config and then import the configuration into this org -
+
+![image](https://user-images.githubusercontent.com/375321/214380828-8ef6ae22-63e8-4c9e-89e2-606af9eac414.png)
