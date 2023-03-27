@@ -23,7 +23,7 @@
 #### [Can I create a custom export file for importing into Simpli List Views using the import function?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-custom-export-file-for-importing-into-simpli-list-views-using-the-import-function-1)
 #### [One of my fields will not allow for inline editing. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#one-of-my-fields-will-not-allow-for-inline-editing-why-1)
 #### [Why is text filtering not available for some of my custom list views](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-text-filtering-not-available-for-some-of-my-custom-list-views-1)
-#### [I refreshed my sandbox and now get the following error - Global config not found. Go to the admin page and either import a config file or create a new config.](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-refreshed-my-sandbox-and-now-get-the-following-error---global-config-not-found-go-to-the-admin-page-and-either-import-a-config-file-or-create-a-new-config-1)
+#### [I refreshed my sandbox and now get the following error - "Global config not found. Go to the admin page and either import a config file or create a new config."](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-refreshed-my-sandbox-and-now-get-the-following-error---global-config-not-found-go-to-the-admin-page-and-either-import-a-config-file-or-create-a-new-config-1)
 <br/>
 <br/>
 
