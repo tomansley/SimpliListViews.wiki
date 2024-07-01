@@ -366,8 +366,12 @@ Both core and custom list views can be cloned. Do the following steps to clone a
 
 ![image](https://github.com/tomansley/SimpliListViews/assets/375321/0f08528e-546f-4e8a-b51d-a153a1a65c51)
 
-3. When cloning remove all data in the following fields – ListView Id, Primary Key, Describe. Those fields will be repopulated as necessary or are not needed.
-4. Now that the record is saved change the record type to CUSTOM and save again.
+3. When cloning remove all data in the following fields – ListView Id, Primary Key, Describe. Those fields will be repopulated as necessary or are not needed. Save the record.
+4. Now that the record is saved change the following fields - 
+    * Record type to Custom.
+    * Custom Apex Class to ListViewCustomManual.
+    * Subtype to Manual
+Save again.
 5. Make sure your list view is working by checking using the Simpli List Views Example app and the Everything Example tab. Select the list view to be sure. 
 6. Now that the list view works we want to make changes to it by updating the following fields -  
     * ListView Query - update the query with the SOQL that you intend to use.
