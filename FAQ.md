@@ -24,6 +24,7 @@
 #### [One of my fields will not allow for inline editing. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#one-of-my-fields-will-not-allow-for-inline-editing-why-1)
 #### [Why is text filtering not available for some of my custom list views](https://github.com/tomansley/SimpliListViews/wiki/FAQ#why-is-text-filtering-not-available-for-some-of-my-custom-list-views-1)
 #### [I refreshed my sandbox and now get the following error - "Global config not found. Go to the admin page and either import a config file or create a new config."](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-refreshed-my-sandbox-and-now-get-the-following-error---global-config-not-found-go-to-the-admin-page-and-either-import-a-config-file-or-create-a-new-config-1)
+#### [I want to clone a list view. How do I do it?](https://github.com/tomansley/SimpliListViews/wiki/FAQ/#i-want-to-clone-a-list-view-how-do-i-do-it-1)
 <br/>
 <br/>
 
@@ -356,3 +357,19 @@ If you are missing any then add a new one manually. You should be able to look a
 ![image](https://user-images.githubusercontent.com/375321/214397797-c6ea6f04-8b29-4bef-a5dc-8136fb57b266.png)
 
 Once the config parameters have been created see if you can access the admin page and refresh the list views.
+
+## I want to clone a list view. How do I do it?
+Both core and custom list views can be cloned. Do the following steps to clone a list view.
+
+1. Go to the Simpli List Views Admin app and click on the List Views tab. 
+2. Find the list view that you would like to clone. For example -
+
+![image](https://github.com/tomansley/SimpliListViews/assets/375321/0f08528e-546f-4e8a-b51d-a153a1a65c51)
+
+3. When cloning remove all data in the following fields – ListView Id, Primary Key, Describe. Those fields will be repopulated as necessary or are not needed.
+4. Now that the record is saved change the record type to CUSTOM and save again.
+5. Make sure your list view is working by checking using the Simpli List Views Example app and the Everything Example tab. Select the list view to be sure. 
+6. Now that the list view works we want to make changes to it by updating the following fields -  
+    * ListView Query - update the query with the SOQL that you intend to use.
+    * ListView Columns - update this field with a JSON representation of the columns in your SOQL. Look at other custom list views to get an idea for what is needed.
+7. Save and retest. Your custom list view is now available for users.
