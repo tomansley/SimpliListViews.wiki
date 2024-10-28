@@ -152,7 +152,7 @@ Yes. A custom list view will need to be created for this.
 <br/>
 
 ## List view sorting is not working. Why?
-Sorting is configured to work out of the box. But if sorting is not working the following should be checked - 
+Multi-column sorting is configured to work out of the box. But if sorting is not working the following should be checked - 
 1. Users must have create, edit and delete permissions for the List View User Config custom object.
 2. If you have a page with an SLV component dragged on to the page then check the components config. Specifically the "Do Not Allow Sorting" checkbox should NOT be checked.
 
