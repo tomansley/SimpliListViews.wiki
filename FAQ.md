@@ -11,6 +11,7 @@
 #### [Can I add my own extra fields to a list view?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-add-my-own-extra-fields-to-a-list-view-1)
 #### [What's the difference between core and custom list views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#whats-the-difference-between-core-and-custom-list-views-1)
 #### [Can I create a list view with child records?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-list-view-with-child-records-1)
+#### [List view sorting does not work. Why?]
 #### [List view sorting is not being saved for next time. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-sorting-is-not-being-saved-for-next-time-why-1)
 #### [I created a custom list view but don't want it to be available to every user](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-created-a-custom-list-view-but-dont-want-it-to-be-available-to-every-user-1)
 #### [I want to be able to edit records on a Simpli List View. What are my options?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-want-to-be-able-to-edit-records-on-a-simpli-list-view-what-are-my-options-1)
@@ -145,6 +146,24 @@ Custom list views are created through the Simpli List Views app by adding a reco
 
 ## Can I create a list view with child records?
 Yes. A custom list view will need to be created for this.
+
+***
+
+<br/>
+
+## List view sorting is not working. Why?
+Sorting is configured to work out of the box. But if sorting is not working the following should be checked - 
+1. Users must have create, edit and delete permissions for the List View User Config custom object.
+2. If you have a page with an SLV component dragged on to the page then check the components config. Specifically the "Do Not Allow Sorting" checkbox should NOT be checked.
+
+![image](https://github.com/user-attachments/assets/016e3133-350b-41a2-92d0-f509c0382d0c)
+
+3. Ensure the global admin setting allows sorting. This config setting should be set to "No".
+
+![image](https://github.com/user-attachments/assets/2455318d-c871-492c-9fb5-efa49473890c)
+
+
+![Sorting Security Settings](https://github.com/tomansley/SimpliListViews/blob/master/.github/Wiki/FAQ/Images/sorting-profile-security.png)
 
 ***
 
