@@ -11,7 +11,7 @@
 #### [Can I add my own extra fields to a list view?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-add-my-own-extra-fields-to-a-list-view-1)
 #### [What's the difference between core and custom list views?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#whats-the-difference-between-core-and-custom-list-views-1)
 #### [Can I create a list view with child records?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#can-i-create-a-list-view-with-child-records-1)
-#### [List view sorting does not work. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-sorting-is-not-working-why-1)
+#### [List view sorting does not work. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-sorting-is-not-working-why)
 #### [List view sorting is not being saved for next time. Why?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#list-view-sorting-is-not-being-saved-for-next-time-why-1)
 #### [I created a custom list view but don't want it to be available to every user](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-created-a-custom-list-view-but-dont-want-it-to-be-available-to-every-user-1)
 #### [I want to be able to edit records on a Simpli List View. What are my options?](https://github.com/tomansley/SimpliListViews/wiki/FAQ#i-want-to-be-able-to-edit-records-on-a-simpli-list-view-what-are-my-options-1)
